@@ -1,0 +1,126 @@
+{
+	"about": "Tuning numbers used by the map and by the stand-in battle, cut down from the game's own table.",
+	"look": {
+		"stub_under_m": 18.0
+	},
+	"trench": {
+		"waypoint_share": 0.55,
+		"leader_there_m": 5.0,
+		"from": "A unit moves on to its next waypoint when most of its men, or its leader, are there: a design decision. The numbers are guesses."
+	},
+	"strikes": {
+		"from": "points are design decisions, still open to tuning. All other numbers are guesses. Nobody further away than spread_m + reach_m can be hit; that sum is the danger circle on the map.",
+		"mortar81": {
+			"name": "81 mm mortar",
+			"kind": "mortar81",
+			"points": 50,
+			"rounds": 4,
+			"spread_m": 12.0,
+			"lands_s": 25.0,
+			"gap_s": [
+				2.5,
+				4.0
+			],
+			"reach_m": 22
+		},
+		"mortar120": {
+			"name": "120 mm mortar",
+			"kind": "mortar120",
+			"points": 75,
+			"rounds": 4,
+			"spread_m": 15.0,
+			"lands_s": 30.0,
+			"gap_s": [
+				3.0,
+				5.0
+			],
+			"reach_m": 40
+		},
+		"howitzer105": {
+			"name": "105 mm artillery",
+			"kind": "howitzer105",
+			"points": 100,
+			"rounds": 6,
+			"spread_m": 18.0,
+			"lands_s": 40.0,
+			"gap_s": [
+				2.5,
+				4.5
+			],
+			"reach_m": 45
+		}
+	},
+	"units": {
+		"from": "How many of each weapon a unit of 30 carries: guesses.",
+		"fr": {
+			"line": {
+				"name": "Regulars",
+				"guns": {
+					"mas36": 15,
+					"mas49": 3,
+					"garand": 3,
+					"mat49": 4,
+					"carbine": 2,
+					"fm2429": 2
+				}
+			},
+			"legion": {
+				"name": "Legion",
+				"guns": {
+					"mas36": 18,
+					"mas49": 4,
+					"mat49": 3,
+					"thompson": 1,
+					"fm2429": 3
+				}
+			},
+			"paras": {
+				"name": "Paras",
+				"guns": {
+					"carbine": 9,
+					"carbine_m1a1": 5,
+					"mat49": 9,
+					"mas36_cr39": 3,
+					"fm2429": 3
+				}
+			},
+			"tirailleurs": {
+				"name": "Tirailleurs",
+				"guns": {
+					"mas36": 20,
+					"mas36_lg48": 2,
+					"mat49": 3,
+					"garand": 2,
+					"fm2429": 2
+				}
+			},
+			"tai": {
+				"name": "Tai",
+				"guns": {
+					"mas36": 17,
+					"carbine": 7,
+					"mat49": 3,
+					"fm2429": 2
+				}
+			}
+		},
+		"vm": {
+			"line": {
+				"name": "Regulars",
+				"guns": {
+					"mauser": 17,
+					"type50": 8,
+					"zb26": 3
+				}
+			},
+			"assault": {
+				"name": "Assault troops",
+				"guns": {
+					"type50": 17,
+					"mauser": 9,
+					"zb26": 4
+				}
+			}
+		}
+	}
+}

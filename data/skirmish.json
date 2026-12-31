@@ -1,0 +1,134 @@
+{
+	"about": "Numbers of the skirmish. Design decisions: tickets 300 and 120, hold_s 120, no time limit, the player starts the attack, prices 100, 120 and 130, tickets are not a cap on men (most_up 0 means no limit). All other numbers are guesses.",
+	"title": "Eliane 2",
+	"attacker": {
+		"side": "vm",
+		"name": "Viet Minh",
+		"tickets": 300,
+		"units": [
+			{
+				"men": 30,
+				"from": "Viet Minh start north-east",
+				"kind": "line"
+			},
+			{
+				"men": 30,
+				"from": "Viet Minh start east",
+				"kind": "assault"
+			},
+			{
+				"men": 30,
+				"from": "Viet Minh start south-east",
+				"kind": "line"
+			}
+		],
+		"from": [
+			"Viet Minh start north-east",
+			"Viet Minh start east",
+			"Viet Minh start south-east",
+			"Viet Minh start south"
+		],
+		"kinds": {
+			"line": {
+				"name": "Regulars",
+				"points": 100,
+				"ready": true
+			},
+			"assault": {
+				"name": "Assault troops",
+				"points": 120,
+				"ready": true
+			}
+		},
+		"unit_men": 30,
+		"most_up": 90
+	},
+	"defender": {
+		"side": "fr",
+		"name": "French",
+		"tickets": 120,
+		"units": [
+			{
+				"men": 15,
+				"from": "French spawn main",
+				"kind": "line",
+				"to": "Attack point top trench"
+			},
+			{
+				"men": 15,
+				"from": "French spawn small ring",
+				"kind": "legion",
+				"to": "Attack point small ring trench"
+			}
+		],
+		"from": [
+			"French spawn main"
+		],
+		"kinds": {
+			"line": {
+				"name": "Regulars",
+				"points": 100,
+				"ready": true
+			},
+			"tirailleurs": {
+				"name": "Tirailleurs",
+				"points": 100,
+				"ready": true
+			},
+			"tai": {
+				"name": "Tai",
+				"points": 100,
+				"ready": true
+			},
+			"legion": {
+				"name": "Legion",
+				"points": 120,
+				"ready": true
+			},
+			"paras": {
+				"name": "Paras",
+				"points": 130,
+				"ready": true
+			}
+		},
+		"unit_men": 30,
+		"most_up": 0
+	},
+	"attack": "Attack point top trench",
+	"summit": {
+		"at": [
+			-28.0,
+			-32.0
+		],
+		"radius_m": 20,
+		"hold_s": 120,
+		"pushed_off": "reset"
+	},
+	"time_limit": {
+		"on": false,
+		"seconds": 1200
+	},
+	"main_spawn": "French spawn main",
+	"forward_spawn": {
+		"at": [
+			0.0,
+			-46.0
+		],
+		"enemy": [
+			0,
+			-1
+		],
+		"close_m": 20,
+		"reopens": true,
+		"open_m": 20
+	},
+	"points": {
+		"start": {
+			"fr": 200,
+			"vm": 100
+		},
+		"every_10_s": 10,
+		"per_kill": 3,
+		"most": 600
+	}
+}
