@@ -22,15 +22,31 @@ The two pictures here are the same moment. The first is what the player sees. In
 
 ![The same moment with every real enemy drawn as a white dot](pictures/battle_map_with_real_enemies.png)
 
-## The choices, and what they mean for the player
+## Why it works this way
 
-| Choice | What it means in play |
+These are the designer's reasons, in his own words.
+
+**Unseen enemies are hidden.** "A commander only knows what his men have seen or heard. Showing every enemy would turn it into a board game and remove the real problem of deciding without full information."
+
+In this version only sight counts, not sound. Hills and trench walls block the view, so an empty part of the map may be safe, or may only be unwatched.
+
+**Old sightings fade to a gray last-known marker.** "Information goes stale. The marker shows where the enemy was and how old that is, so the player has to judge whether it still holds."
+
+The gray marker fades away over 20 seconds.
+
+**No enemy numbers on the map.** "A real commander gets reports, not exact counts. The player reads the situation from what is shown, not from a stat sheet."
+
+A marker gives the kind of enemy: rifles, submachine guns or machine gun. Your own units do show how many men they have left.
+
+**One "go here" order.** "I command the whole battle, not each soldier. I say where a unit should go, and its leader decides how to defend, attack or clear on the way."
+
+In this excerpt that decision is made for the unit as a whole, and only between defending and attacking. You can add points along the way, or tell a unit to stay exactly where you put it.
+
+## Other rules that shape the decision
+
+| Rule | What it means in play |
 | --- | --- |
-| An enemy is on the map only if one of your men can see him. Hills and trench walls block the view. | An empty part of the map may be safe, or may only be unwatched. |
-| An enemy who drops out of sight turns gray, stays where he was last seen, shows how long ago that was, and fades away over 20 seconds. | You judge how far to trust an old report. |
-| A marker gives the kind of enemy (rifles, submachine guns, machine gun), never the number. | You know what is there, not how much. |
 | Trenches are coloured by who holds them as far as your side knows. | "Nobody seen in it" does not mean empty. |
-| There is one order, "go here". The unit decides whether that means defend or attack. You can add points along the way, or tell it to stay exactly there. | You decide where and when, not each man's move. |
 | Units and strikes cost points. Every death costs a ticket, and a side with no tickets has lost. | Calling more men is not free if they die. |
 | A strike takes 25 to 40 seconds to land and can hit your own men. A circle shows the danger zone. | You aim at where the enemy will be, using reports that are getting older. |
 | The battle keeps running while you read the map. | Waiting for a better report has a cost. |
